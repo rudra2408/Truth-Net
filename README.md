@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-Fake news is a form of news consisting of deliberate disinformation or hoaxes spread via traditional news media or online social media.In this project, I have used different natural language processing (NLP) based machine learning and deep learning approaches including BERT to detect fake news from news headlines. Generally, a fake headline is a news headline which may read one way or state something as fact, but then the body of the article says something different. The Internet term for this type of misleading fake news is **“clickbait”** —headlines that catch a reader’s attention to make them click on the fake news. This type of fake news is misleading at best and untrue at worst.
+Fake news is a form of news consisting of deliberate disinformation or hoaxes spread via traditional news media or online social media.In this project, I have used different natural language processing (NLP) based machine learning and deep learning approaches including GloVe to detect fake news from news headlines. Generally, a fake headline is a news headline which may read one way or state something as fact, but then the body of the article says something different. The Internet term for this type of misleading fake news is **“clickbait”** —headlines that catch a reader’s attention to make them click on the fake news. This type of fake news is misleading at best and untrue at worst.
 
 ![Screenshot Predict](https://media.giphy.com/media/xT4ApznCZTtuBjmHHa/giphy.gif)
 
@@ -12,7 +12,7 @@ In this project, I have extracted interesting patterns from the headline text us
 - Exploratory data analysis & Feature Engineering using NLP
 - Machine Learning Modeling using text based features
 - Deep Learning Modeling (LSTM) using text based features
-- BERT model building from tex based features
+- GloVe model building from tex based features
 
 ## About Data
 
@@ -68,7 +68,7 @@ or
 
 or
 
-```ipython notebook fake_news_classification_using_BERT.ipynb```
+```ipython notebook fake_news_classification_using_GloVe.ipynb```
 
 This will open the Jupyter Notebook software and project file in your browser.
 
