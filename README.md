@@ -62,13 +62,6 @@ or
 
 ```ipython notebook fake news headline LSTM.ipynb```
 
-or
-
-```ipython notebook fake_news_classification_machine_learning_approach.ipynb```
-
-or
-
-```ipython notebook fake_news_classification_using_GloVe.ipynb```
 
 This will open the Jupyter Notebook software and project file in your browser.
 
